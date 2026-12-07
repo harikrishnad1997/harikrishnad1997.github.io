@@ -319,26 +319,50 @@
 							</article>
 						<!-- Skills -->
 						<article id="skill">
-							<h2 class="major">Skills</h2>									
+							<h2 class="major">Skills</h2>
 							<span class="image main"><img src="images/tools.jpg" alt="" /></span>
-							<!-- <script src="https://cdn.anychart.com/releases/v8/js/anychart-tag-cloud.min.js">
-								var data = ["the", "quick", "brown", "fox", "jumps", "over", "the", "lazy", "dog"];
-								
-								var cloud = new WordCloud(document.getElementById("cloud"));
-								cloud.data(data)
-									   .size(200)
-									   .font("Arial", 18, "white");
-								cloud.draw();
-							</script>
-							<div id="cloud"></div> -->
-							<li>Statistical Methods: Regression, Correlation, A/B(Hypotheses) Testing, Clustering and Classification Methods, Time-series Analysis</li>
-							<li>Machine Learning: Supervised Learning, Unsupervised Learning, Classification, Time Series, Linear & Logistic Regression, Advance Statistical Analysis, Decision Trees, KNN, Random Forest, K-Means Clustering, Neural Netwroks, Large Language Models, Diffusion Models</li>
-							<li>Programming Languages: Python, SQL, R, MATLAB, STATA, MS Excel, Pytorch, Keras, Tensorflow, HuggingFace, FastAI</li>
-							<li>Cloud Platforms: Google Cloud Platform, AWS, Azure</li>
-							<li>Databases: Oracle DB, MySQL, SQL Server, Google BigQuery, MongoDB</li>
-							<li>Data visualization tools: Tableau, PowerBI, Looker Studio, Metabase</li>
-							<li>Big Data & ETL Tools: Airflow, HDFS, Hadoop Map Reduce, Hive, Databricks</li>
-							<li>Data Mining: Data Cleaning, Data Wrangling, Data Exploration, Data Visualization, Data Analysis, Data Mining, Data Modelling, Data Interpretation, Data Presentation</li>
+							<style>
+								.skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.5rem}
+								@media screen and (max-width:736px){.skills-grid{grid-template-columns:1fr}}
+								.skill-card{background:rgba(255,255,255,0.075);border:solid 1px rgba(255,255,255,0.25);border-radius:4px;padding:1rem 1.25rem}
+								.skill-card h3{margin:0 0 0.75rem;font-size:0.85rem;letter-spacing:0.1rem;text-transform:uppercase}
+								.skill-tags{display:flex;flex-wrap:wrap;gap:0.4rem}
+								.skill-tag{display:inline-block;padding:0.25rem 0.7rem;border:solid 1px rgba(255,255,255,0.5);border-radius:999px;font-size:0.8rem;line-height:1.4;background:rgba(255,255,255,0.05);white-space:nowrap}
+							</style>
+							<div class="skills-grid">
+								<div class="skill-card">
+									<h3>Statistical Methods</h3>
+									<div class="skill-tags"><span class="skill-tag">Regression</span><span class="skill-tag">Correlation</span><span class="skill-tag">A/B Testing</span><span class="skill-tag">Hypothesis Testing</span><span class="skill-tag">Clustering &amp; Classification</span><span class="skill-tag">Time-Series Analysis</span></div>
+								</div>
+								<div class="skill-card">
+									<h3>Machine Learning</h3>
+									<div class="skill-tags"><span class="skill-tag">Supervised Learning</span><span class="skill-tag">Unsupervised Learning</span><span class="skill-tag">Classification</span><span class="skill-tag">Time Series</span><span class="skill-tag">Linear &amp; Logistic Regression</span><span class="skill-tag">Advanced Statistical Analysis</span><span class="skill-tag">Decision Trees</span><span class="skill-tag">KNN</span><span class="skill-tag">Random Forest</span><span class="skill-tag">K-Means Clustering</span><span class="skill-tag">Neural Networks</span><span class="skill-tag">Large Language Models</span><span class="skill-tag">Diffusion Models</span></div>
+								</div>
+								<div class="skill-card">
+									<h3>Programming Languages</h3>
+									<div class="skill-tags"><span class="skill-tag">Python</span><span class="skill-tag">SQL</span><span class="skill-tag">R</span><span class="skill-tag">MATLAB</span><span class="skill-tag">STATA</span><span class="skill-tag">MS Excel</span><span class="skill-tag">PyTorch</span><span class="skill-tag">Keras</span><span class="skill-tag">TensorFlow</span><span class="skill-tag">Hugging Face</span><span class="skill-tag">FastAI</span></div>
+								</div>
+								<div class="skill-card">
+									<h3>Cloud Platforms</h3>
+									<div class="skill-tags"><span class="skill-tag">Google Cloud Platform</span><span class="skill-tag">AWS</span><span class="skill-tag">Azure</span></div>
+								</div>
+								<div class="skill-card">
+									<h3>Databases</h3>
+									<div class="skill-tags"><span class="skill-tag">Oracle DB</span><span class="skill-tag">MySQL</span><span class="skill-tag">SQL Server</span><span class="skill-tag">Google BigQuery</span><span class="skill-tag">MongoDB</span></div>
+								</div>
+								<div class="skill-card">
+									<h3>Data Visualization</h3>
+									<div class="skill-tags"><span class="skill-tag">Tableau</span><span class="skill-tag">Power BI</span><span class="skill-tag">Looker Studio</span><span class="skill-tag">Metabase</span></div>
+								</div>
+								<div class="skill-card">
+									<h3>Big Data &amp; ETL Tools</h3>
+									<div class="skill-tags"><span class="skill-tag">Airflow</span><span class="skill-tag">HDFS</span><span class="skill-tag">Hadoop MapReduce</span><span class="skill-tag">Hive</span><span class="skill-tag">Databricks</span></div>
+								</div>
+								<div class="skill-card">
+									<h3>Data Mining</h3>
+									<div class="skill-tags"><span class="skill-tag">Data Cleaning</span><span class="skill-tag">Data Wrangling</span><span class="skill-tag">Data Exploration</span><span class="skill-tag">Data Visualization</span><span class="skill-tag">Data Analysis</span><span class="skill-tag">Data Mining</span><span class="skill-tag">Data Modelling</span><span class="skill-tag">Data Interpretation</span><span class="skill-tag">Data Presentation</span></div>
+								</div>
+							</div>
 						</article>
 
 						<!-- Contact -->
