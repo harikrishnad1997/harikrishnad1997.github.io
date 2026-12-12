@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["WK9QSA4M7P.com.routelandmarkexplorer.app"],
+        "components": [{ "/": "/hari-guide/*", "comment": "Hari's Guide: Meta glasses link back" }]
+      }
+    ]
+  }
+}
